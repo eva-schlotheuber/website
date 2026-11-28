@@ -368,15 +368,28 @@ a:visited {
         timeline-scope: --overview;
     }
 
-    #toc {
-        view-timeline: --overview block;
-    }
+    .site-header {
+           view-timeline: --header block;
+       }
 
-    .back-to-top {
-        animation: reveal-back-to-top auto steps(1, end) both;
-        animation-timeline: --overview;
-        animation-range: exit;
-    }
+       #toc {
+           view-timeline: --overview block;
+       }
+
+       .back-to-top {
+           animation: reveal-back-to-top auto steps(1, end) both;
+           animation-range: exit;
+       }
+
+       /* index.html: reveal once the table of contents has scrolled out */
+       body:has(#toc) .back-to-top {
+           animation-timeline: --overview;
+       }
+
+       /* cv.html (and any page without #toc): reveal once the header has scrolled out */
+       body:not(:has(#toc)) .back-to-top {
+           animation-timeline: --header;
+       }
 }
 
 /* --------------------------------------------------------------------------
