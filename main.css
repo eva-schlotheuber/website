@@ -274,6 +274,61 @@ a:visited {
 }
 
 /* --------------------------------------------------------------------------
+   CV — Lebenslauf
+   -------------------------------------------------------------------------- */
+
+.cv-group {
+    margin-top: 1.75rem;
+}
+
+.cv-group:first-of-type {
+    margin-top: 0.75rem;
+}
+
+.cv-group h3 {
+    margin: 0 0 0.5rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--border);
+    font-family: var(--font-serif);
+    font-size: 1.2rem;
+    font-weight: 600;
+    letter-spacing: 0.01em;
+    color: var(--accent);
+}
+
+.cv-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.cv-item {
+    display: grid;
+    grid-template-columns: 8.5rem 1fr;
+    gap: 0.15rem 1.25rem;
+    align-items: baseline;
+    padding: 0.7rem 0.25rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.cv-item:last-child {
+    border-bottom: none;
+}
+
+.cv-period {
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    line-height: 1.4;
+    color: var(--muted);
+}
+
+.cv-text {
+    font-size: 0.95rem;
+    line-height: 1.55;
+}
+
+/* --------------------------------------------------------------------------
    Back to top of page button
    -------------------------------------------------------------------------- */
 
@@ -353,5 +408,15 @@ a:visited {
 
     #toc .overview ul {
         grid-template-columns: 1fr;
+    }
+
+    .cv-item {
+        grid-template-columns: 1fr;
+        gap: 0.1rem 0;
+        padding: 0.6rem 0.25rem;
+    }
+
+    .cv-period {
+        font-size: 0.8rem;
     }
 }
